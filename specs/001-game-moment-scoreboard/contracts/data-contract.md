@@ -61,7 +61,7 @@ Example values are illustrative.
 | Field | Type | Meaning |
 |-------|------|---------|
 | `game_id` | string | Matches the entry in `games.json` |
-| `snapshots` | array | Moments of the game, ordered by `seconds_elapsed` ascending |
+| `snapshots` | array | Moments of the game in game order; `seconds_elapsed` never decreases (a period end and the next period start share a value) |
 | `snapshots[].period` | integer | 1–4 quarters; 5 = first overtime, 6 = second, ... |
 | `snapshots[].clock` | string | Time remaining in the period, `MM:SS`, fractional seconds rounded up |
 | `snapshots[].seconds_elapsed` | integer | Game seconds elapsed since tip-off (quarters 720 s, overtimes 300 s) |

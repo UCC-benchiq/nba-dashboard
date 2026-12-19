@@ -45,7 +45,8 @@ Checked against the installed nba_api 1.12.0 (`expected_data`).
 - **Decision**: `scripts/fetch_sample_data.py` queries LeagueGameFinder for the 2024-25 NBA
   regular season (`league_id_nullable="00"`, `season_nullable="2024-25"`,
   `season_type_nullable="Regular Season"`) and picks, deterministically, the 4 earliest games plus
-  the earliest game that went to overtime (team `MIN` > 240). It sleeps about 1 second between
+  the earliest game that went to overtime (team `MIN` >= 265; regulation games show 239–241, so
+  "> 240" would misfire). It sleeps about 1 second between
   requests and retries a failed request up to 3 times. Season and selection rule are constants
   at the top of the script.
 - **Rationale**: Deterministic, so re-running produces the same files; guarantees at least one

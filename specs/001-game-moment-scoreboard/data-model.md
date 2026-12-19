@@ -82,7 +82,8 @@ Events of a game are ordered by `period`, `seconds_remaining` descending, then `
 
 Invariants per game (tested):
 
-- Snapshots are strictly increasing by `seconds_elapsed`.
+- Snapshots are in game order: `seconds_elapsed` never decreases (a period end and the next
+  period start share the same value).
 - The first snapshot is `period 1`, `12:00`, `0`–`0`.
 - The last snapshot is the final period at `00:00`, and its scores equal the game's final scores.
 - No two snapshots share `(period, clock)`.
