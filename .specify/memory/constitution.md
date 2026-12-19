@@ -1,37 +1,3 @@
-<!--
-Sync Impact Report
-==================
-Version change: 1.0.0 → 2.0.0
-Bump rationale: MAJOR. All principles were replaced or redefined from explicit user input, and
-the former "Real-Time Resilience" principle was removed (it conflicts with the static,
-precomputed architecture).
-
-Modified principles (old → new):
-- I. Decision-First Design → removed (not in the adopted principle set)
-- II. Data Integrity & Provenance → replaced by II. Raw Data Isolation and
-  III. Versioned Data Contract
-- III. Explainable Analytics → replaced by I. Pipeline Owns All Computation
-- IV. Real-Time Resilience → removed (live feeds and 5-second update targets are incompatible
-  with a static, precomputed site)
-- V. Simplicity & Demo-Readiness → redefined as VII. Build Only What the Spec Asks
-
-Added principles:
-- IV. Static Frontend, No Server, No Secrets
-- V. Tremor for Structure, frontend-design for Styling
-- VI. Tested Pipeline, Gated Deploys
-
-Added sections: none (sections retitled and rewritten to match the new principles)
-- Technology & Design Constraints → Technology Stack & Repository Layout
-- Development Workflow & Quality Gates → Development Workflow & Quality Gates (rewritten)
-
-Removed sections: none
-
-Deferred items / follow-up TODOs:
-- docs/data-contract.md, data/raw/, scripts/ and the GitHub Actions workflow do not exist yet;
-  the constitution requires them but they are created by feature work, not by this amendment.
-- Ratification date kept at 2026-12-19 (first adoption).
--->
-
 # BenchIQ Constitution
 
 BenchIQ is an NBA bench decision dashboard built for a sports analytics competition.

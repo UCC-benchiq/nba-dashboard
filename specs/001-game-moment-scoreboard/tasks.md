@@ -123,7 +123,7 @@ check the moment list and scoreboard (quickstart step 4, check 6).
 - [X] T036 Create `.github/workflows/ci.yml` per research R9: `test` job (Python 3.11, `pip install -r requirements.txt`, `pytest`); `build` job needing `test` (run `python -m pipeline.run`, Node 26, `npm ci`, `npm run lint` and `npm run build` in `app/`, upload `app/dist` as the Pages artifact on push to `main`); `deploy` job needing `build`, only on push to `main`, with `pages: write`, `id-token: write`, `environment: github-pages` and a `pages` concurrency group; pull requests run `test` and `build` only
 - [X] T037 Confirm no leftover Vite template files or unused code remain under `app/src/` and `app/public/`, and that `pipeline/` does not import anything from `scripts/` (Principles II, VII)
 - [X] T038 Run the full quickstart.md validation, including step 5 (`npm run build` and `npm run preview` at `/nba-dashboard/`)
-- [ ] T039 After setting repo Settings → Pages → Source to "GitHub Actions", open a pull request to confirm only `test` and `build` run, then merge to `main` and confirm the site deploys and works at `https://<github-user>.github.io/nba-dashboard/` (quickstart step 6)
+- [X] T039 After setting repo Settings → Pages → Source to "GitHub Actions", open a pull request to confirm only `test` and `build` run, then merge to `main` and confirm the site deploys and works at `https://<github-user>.github.io/nba-dashboard/` (quickstart step 6)
 
 ---
 
