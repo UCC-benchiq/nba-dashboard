@@ -158,3 +158,18 @@ vite.config.ts.timestamp-*
 
 #spec-kit
 .claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated pipeline output (rebuilt by CI)
+app/public/data/

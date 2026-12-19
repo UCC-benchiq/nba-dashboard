@@ -1,0 +1,16 @@
+gameId,actionNumber,clock,period,teamTricode,scoreHome,scoreAway,actionType,subType,description
+0029900002,1,PT12M00.00S,1,,0,0,period,start,Start of 1st Period
+0029900002,2,PT06M00.00S,1,PHI,2,0,Made Shot,Layup,PHI layup
+0029900002,3,PT00M00.00S,1,,2,0,period,end,End of 1st Period
+0029900002,4,PT12M00.00S,2,,,,period,start,Start of 2nd Period
+0029900002,5,PT06M00.00S,2,DEN,2,2,Made Shot,Layup,DEN layup
+0029900002,6,PT00M00.00S,2,,2,2,period,end,End of 2nd Period
+0029900002,7,PT12M00.00S,3,,,,period,start,Start of 3rd Period
+0029900002,8,PT00M00.00S,3,,,,period,end,End of 3rd Period
+0029900002,9,PT12M00.00S,4,,,,period,start,Start of 4th Period
+0029900002,10,PT00M10.00S,4,PHI,4,2,Made Shot,Jump Shot,PHI jumper
+0029900002,11,PT00M02.00S,4,DEN,4,4,Made Shot,Layup,DEN layup
+0029900002,12,PT00M00.00S,4,,4,4,period,end,End of 4th Period
+0029900002,13,PT05M00.00S,5,,,,period,start,Start of 1st Overtime
+0029900002,14,PT02M30.00S,5,DEN,4,7,Made Shot,3PT Jump Shot,DEN three
+0029900002,15,PT00M00.00S,5,,4,7,period,end,End of 1st Overtime

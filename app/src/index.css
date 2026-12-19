@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/*
+  Theme tokens (Principle V): all styling choices live here.
+  Subject: an arena scoreboard read from the bench. Court-paint navy, LED-white scores,
+  one shot-clock amber reserved for focus and selection.
+*/
+@theme {
+  --color-court: #10243f;
+  --color-surface: #183357;
+  --color-surface-raised: #21416b;
+  --color-line: #2f5480;
+  --color-ink: #f4f7fb;
+  --color-muted: #9db2cc;
+  --color-accent: #f2b134;
+  --color-danger: #ffb4a8;
+
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
+
+  --text-score: clamp(4.5rem, 21vw, 16rem);
+  --text-score--line-height: 0.9;
+  --text-team: clamp(2rem, 5vw, 3.5rem);
+  --text-team--line-height: 1;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-court font-sans text-ink antialiased;
+  }
+}
