@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "tremor-design-system": {
+      "commit": "2da55c784b3341f73c353cda0bc404a19c388fda",
+      "computedHash": "cff209ff3b71281eb40250d81a1d98bfc12823543f19cfe509c7e4a31322ea8f",
+      "skillPath": "skills/tremor-design-system/SKILL.md",
+      "source": "fefogarcia/approved-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
